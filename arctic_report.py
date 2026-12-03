@@ -57,4 +57,4 @@ largest = country_comms.iloc[0]
 
 print(f'Number of communities in {COUNTRY}:', len(country_comms))
 print(f'Largest community in {COUNTRY}:', largest['name'])
-print('Population:', largest['population'])
+print(f"Population: {largest['population']:,}")
